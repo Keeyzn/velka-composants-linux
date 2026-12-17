@@ -7,3 +7,6 @@ libass     https://github.com/libass/libass.git        0.17.5      4a05d8127f525
 libplacebo https://github.com/haasn/libplacebo.git     v7.387.0    275f7dea27924cdd34ab2e6c20e448b6bc4fab65
 ffmpeg     https://github.com/FFmpeg/FFmpeg.git        n9.1        74e4393595cf2b5857f0da925c4e0dd74ea306e5
 mpv        https://github.com/mpv-player/mpv.git       v0.42.0     b0841e8c4d156b8403dc1876c4cbd9011eb583f3
+libdrm     https://gitlab.freedesktop.org/mesa/drm.git libdrm-2.4.134 e984d448b8b17aab853369e6c203e53719f46de1
+libdisplay-info https://gitlab.freedesktop.org/emersion/libdisplay-info.git 0.4.0 c67a3e9bedb05ab61c7443704a1a107e76254595
+libva      https://github.com/intel/libva.git          2.24.1      710eb465c6277ee2cac3e6948767b01eebe7e77a
